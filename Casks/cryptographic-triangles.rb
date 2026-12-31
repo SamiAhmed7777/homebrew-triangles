@@ -1,6 +1,6 @@
 cask "cryptographic-triangles" do
-  version "6.2.6.8"
-  sha256 "becfeabe6a22bced0ddee9abd335ac89c1f8b1ce2596c2789b53cd6afa992953"
+  version "6.2.6.9"
+  sha256 "e99571ad9796dda239894fda4ec393787dbb060c814afc2bd3f67c047cc3198e"
 
   url "https://github.com/SamiAhmed7777/triangles_v5/releases/download/v#{version}/Cryptographic-Triangles-v#{version}-macos-arm64.dmg"
   name "Cryptographic Triangles"
